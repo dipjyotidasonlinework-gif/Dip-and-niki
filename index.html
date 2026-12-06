@@ -463,7 +463,7 @@ footer .love{font-family:var(--script);font-size:2.6rem;line-height:1.2}
 
   /* ---------- soft music (synthesised) ---------- */
   var ac=null,master=null,sched=null,nextT=0,step=0,muted=false,started=false,songP=null,lp=null;
-  try{songP=fetch('audio/song.mp3').then(function(r){if(!r.ok)throw 0;return r.arrayBuffer()})}catch(e){songP=null}
+  try{songP=fetch('biyopi-biyopi-zubeen-garg_YA37ERl7.mp3').then(function(r){if(!r.ok)throw 0;return r.arrayBuffer()})}catch(e){songP=null}
   if(songP)songP.catch(function(){});
   var chords=[[261.63,329.63,392,493.88],[220,261.63,329.63,392],[174.61,261.63,329.63,440],[196,293.66,392,493.88]];
   var pat=[0,1,2,3,2,1,2,1];
